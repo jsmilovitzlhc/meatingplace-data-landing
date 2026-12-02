@@ -30,12 +30,12 @@ h2{font-size:clamp(28px,3.4vw,44px);line-height:1.1;letter-spacing:-.03em;font-w
 .lede{font-size:18px;line-height:1.45;margin-top:28px;opacity:.82;max-width:470px}
 .hero .btn{margin-top:40px}
 .hero-vis{position:relative;align-self:stretch;min-height:440px}
-.win{position:absolute;left:0;top:50%;transform:translateY(-50%);width:calc(100% + 300px);padding:10px;border:1px solid rgba(255,255,255,.14);border-radius:22px;background:rgba(255,255,255,.08)}
+.win{position:absolute;left:0;top:50%;transform:translateY(-50%);width:calc(100% + 24px + max(0px, (100vw - 1200px) / 2) + 160px);padding:10px;border:1px solid rgba(255,255,255,.14);border-radius:22px;background:rgba(255,255,255,.08)}
 
 /* the hero window runs off the right edge (Figma): keep its content clear of the crop */
-.win .chat{padding-right:210px}
+.win .chat{padding-right:190px}
 .win .card{max-width:520px}
-.win .top{padding-right:210px}
+.win .top{padding-right:190px}
 
 /* app chrome shared by hero window and ask row */
 .app{background:#FAF9F5;border-radius:14px;color:#141413;overflow:hidden}
@@ -59,7 +59,7 @@ h2{font-size:clamp(28px,3.4vw,44px);line-height:1.1;letter-spacing:-.03em;font-w
 .conn .ico{width:48px;height:48px;font-size:26px;line-height:48px;border-radius:11px}
 .cname b{display:block;font-size:20px;font-weight:700}
 .cname span{display:block;font-size:14px;color:#73726C;margin-top:2px}
-.on{margin-left:auto;margin-right:200px;font-size:14px;font-weight:700;color:#2F7A4E;background:#E3F1E8;padding:7px 14px;border-radius:999px}
+.on{margin-left:auto;margin-right:180px;font-size:14px;font-weight:700;color:#2F7A4E;background:#E3F1E8;padding:7px 14px;border-radius:999px}
 .srcs{padding:14px 28px 26px}
 .src{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid #F0EEE6;font-size:17px}
 .src:last-child{border-bottom:0}
